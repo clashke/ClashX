@@ -1,2 +1,1 @@
-# ClashX
-ClashX 下载官网客户端分享
+# ClashX 下载官网客户端分享
