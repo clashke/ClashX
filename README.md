@@ -1,6 +1,10 @@
 # ClashX 下载官网客户端分享
 
-
+<br>
+<div align="center">
+  <img width="150" height="150" alt="ClashX" src="https://github.com/user-attachments/assets/db327df9-4c62-46d9-bb9e-a435855fd566" />
+</div>
+<br>
 
 ## :memo: ClashX 节点资源
 
